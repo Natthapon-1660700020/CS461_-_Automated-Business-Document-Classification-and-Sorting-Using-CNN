@@ -1,0 +1,8 @@
+class,precision,recall,f1,support
+invoice,0.6479,0.46,0.5380,100
+purchase_order,0.9118,0.93,0.9208,100
+quote,0.6087,0.84,0.7059,100
+receipt,1.0000,1.00,1.0000,100
+credit_note,1.0000,0.88,0.9362,100
+packing_slip,0.9625,0.77,0.8556,100
+goods_received_note,0.8099,0.98,0.8869,100
